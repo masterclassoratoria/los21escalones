@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Página de ventas del ebook Los 21 Escalones de Jesús Ibarra, un método para que personas tímidas e introvertidas hablen con seguridad en reuniones, presentaciones y entrevistas. Presenta el problema, el método PERC, los seis pilares, los tres bonos, el precio y preguntas frecuentes, con botones de compra. Estética editorial en marfil, azul tinta y dorado, tipografía condensada al estilo de un bestseller.">
 <meta name="description" content="El método para que personas tímidas e introvertidas hablen con seguridad en el trabajo. 30 capítulos, 3 bonos y un plan de 12 semanas.">
 <meta property="og:title" content="Los 21 Escalones — Jesús Ibarra">
-<meta property="og:description" content="Haz que tus ideas se escuchen, se respeten y te eleven en la jerarquía social.">
+<meta property="og:description" content="Hablá con seguridad delante de cualquiera y que tus ideas por fin pesen. El método de Jesús Ibarra, Campeón Nacional de Oratoria.">
 <meta property="og:image" content="og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
@@ -34,9 +34,15 @@ p{margin:0 0 14px}
 .note{font-size:14px;color:var(--sub)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+
+<style>
+.proof{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:15px;color:var(--sub)}
+.proof .av{display:flex}.proof .av img{width:34px;height:34px;border-radius:50%;border:2px solid var(--bg);margin-left:-10px;object-fit:cover}.proof .av img:first-child{margin-left:0}
+.proof b{color:var(--ink)}
+.pricehint{font-size:15px;color:var(--sub)}.pricehint s{opacity:.7}.pricehint b{color:var(--g2)}
+</style>
 </head>
 <body>
-
 <style>
 .nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px)}
@@ -44,9 +50,7 @@ p{margin:0 0 14px}
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 </style>
 <nav class="nav"><div class="wrap"><a class="brand" href="#inicio"><svg width="26" height="30" viewBox="0 0 66 78" aria-hidden="true"><use href="#sym"/></svg>Los 21 Escalones</a><a class="btn" href="#oferta">Quiero el método</a></div></nav>
-
 <svg width="0" height="0" style="position:absolute"><defs><g id="sym"><rect x="0" y="54" width="12" height="10" fill="#C49A45" opacity=".35"/><rect x="12" y="44" width="12" height="20" fill="#C49A45" opacity=".48"/><rect x="24" y="34" width="12" height="30" fill="#C49A45" opacity=".61"/><rect x="36" y="24" width="12" height="40" fill="#C49A45" opacity=".74"/><rect x="48" y="14" width="12" height="50" fill="#C49A45" opacity=".87"/><circle cx="54" cy="6" r="5" fill="#C49A45"/></g></defs></svg>
-
 <style>
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
 .kick{font-size:14px;font-weight:600;color:var(--g2);margin-bottom:14px}
@@ -61,11 +65,11 @@ p{margin:0 0 14px}
 </style>
 <header class="band hero" id="inicio"><div class="wrap">
   <div>
-    <div class="kick">Nuevo ebook de Jesús Ibarra · Campeón Nacional de Oratoria</div>
-    <h1>Tienes buenas ideas. <span>Es hora de que te escuchen.</span></h1>
-    <p class="lede">Los 21 Escalones es el método para que personas tímidas e introvertidas dejen de quedarse calladas en reuniones, presentaciones, videollamadas y entrevistas, y hablen con seguridad aunque hoy les tiemble la voz.</p>
-    <div class="cta"><a class="btn" href="#oferta">Quiero subir mi primer escalón</a><span class="note">Acceso inmediato en Hotmart · PDF y EPUB</span></div>
-    <ul class="chips"><li>30 capítulos prácticos</li><li>3 bonos</li><li>Plan de 12 semanas</li></ul>
+    <div class="kick">Nuevo ebook de Jesús Ibarra · Campeón Nacional de Oratoria de Paraguay</div>
+    <h1>Hablá con seguridad delante de cualquiera <span>y que tus ideas por fin pesen.</span></h1>
+    <p class="lede">Sin temblar, sin quedarte en blanco y sin cambiar tu personalidad. Un método de 21 escalones para personas tímidas e introvertidas que saben lo que quieren decir, pero se traban cuando llega el momento.</p>
+    <div class="cta"><a class="btn js-checkout" href="https://pay.hotmart.com/O108902169A?off=zf18b9pw">Quiero subir mi primer escalón</a><span class="pricehint"><s>USD 27</s> <b>USD 17</b> en lanzamiento · Acceso inmediato</span></div>
+    <div class="proof"><div class="av"><img src="media/av_s1.jpg" alt=""><img src="media/av_t6.jpg" alt=""><img src="media/av_s6.jpg" alt=""><img src="media/av_t4.jpg" alt=""></div><span><b>Más de 1.500 personas</b> ya entrenaron su oratoria con Jesús</span></div>
   </div>
   <div class="book"><img src="mockup.png" alt="Mockup del ebook Los 21 Escalones de Jesús Ibarra" width="741" height="1020"></div>
 </div></header>
@@ -77,11 +81,39 @@ p{margin:0 0 14px}
 .vsl .cta{margin-top:26px;display:flex;justify-content:center}
 </style>
 <section class="band dark vsl" id="video"><div class="wrap">
-  <h2>Mirá este video de 1 minuto</h2>
-  <video controls playsinline preload="metadata" poster="vsl_poster.jpg">
-    <source src="vsl.mp4" type="video/mp4">
+  <h2>Mirá este video de 45 segundos</h2>
+  <video controls playsinline preload="metadata" poster="vsl2_poster.jpg">
+    <source src="vsl2.mp4" type="video/mp4">
   </video>
   <div class="cta"><a class="btn js-checkout" href="https://pay.hotmart.com/O108902169A?off=zf18b9pw">Quiero Los 21 Escalones ahora</a></div>
+</div></section>
+
+<style>
+.who .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.who .col{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--bg2)}
+.who h3{font-size:30px;margin-bottom:12px}
+.who ul{list-style:none;padding:0;margin:0}
+.who li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}
+.who li:last-child{border-bottom:0}
+.who .yes li::before{content:"✓";position:absolute;left:2px;color:var(--g2);font-weight:700}
+.who .no li::before{content:"✕";position:absolute;left:2px;color:var(--sub)}
+@media(max-width:760px){.who .grid{grid-template-columns:1fr}}
+</style>
+<section class="band who" id="para-quien"><div class="wrap">
+  <h2>¿Es para vos?</h2>
+  <div class="grid">
+    <div class="col yes"><h3>Es para vos si…</h3><ul>
+      <li>Sabés lo que querés decir, pero cuando todos te miran te trabás.</li>
+      <li>Te callás en reuniones y después otro dice tu idea y lo felicitan.</li>
+      <li>Te tiembla la voz en presentaciones, videollamadas o entrevistas.</li>
+      <li>Querés que te tomen en serio en tu trabajo, sin fingir ser otra persona.</li>
+    </ul></div>
+    <div class="col no"><h3>No es para vos si…</h3><ul>
+      <li>Buscás un truco mágico que funcione sin practicar.</li>
+      <li>No estás dispuesto a dar pasos pequeños durante unas semanas.</li>
+      <li>Necesitás tratamiento para una ansiedad severa: ahí lo primero es un profesional.</li>
+    </ul></div>
+  </div>
 </div></section>
 
 <style>
@@ -91,29 +123,30 @@ p{margin:0 0 14px}
 .pain .c p{color:#C9CFD8;margin:0}
 </style>
 <section class="band dark pain"><div class="wrap">
-  <h2>¿Te reconoces en alguna de estas escenas?</h2>
+  <h2>¿Te reconocés en alguna de estas escenas?</h2>
   <div class="grid">
     <div class="c"><h3>La idea que no dijiste</h3><p>La tenías clara. Esperaste el momento. Alguien habló antes, y cinco minutos después otro dijo lo mismo y lo felicitaron.</p></div>
     <div class="c"><h3>La mente en blanco</h3><p>Sabías la respuesta. Pero cuando todos te miraron, desapareció. Y saliste pensando que no eras capaz.</p></div>
     <div class="c"><h3>La autopsia de la noche</h3><p>La reunión terminó hace horas, pero tu cabeza sigue repasando la frase en la que te trabaste.</p></div>
   </div>
+  <p class="lede" style="margin:30px auto 0;text-align:center;color:#C9CFD8">Callar parece gratis, pero no lo es: los proyectos, los ascensos y el respeto van a quienes se hacen escuchar, no siempre a quienes mejor trabajan.</p>
 </div></section>
 
 <style>
-.cost .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
-.cost ul{list-style:none;padding:0;margin:0}
-.cost li{padding:14px 0;border-bottom:1px solid var(--line)}
-.cost li b{display:block;font-family:'Bebas Neue';font-size:28px;font-weight:400}
-@media(max-width:760px){.cost .wrap{grid-template-columns:1fr}}
+.tf .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:30px}
+.tf .it{border-top:3px solid var(--g);padding:16px 4px 0}
+.tf .it b{font-family:'Bebas Neue';font-weight:400;font-size:30px;display:block;line-height:1.05;margin-bottom:6px}
+.tf .it p{color:var(--sub);margin:0;font-size:16px}
 </style>
-<section class="band cost"><div class="wrap">
-  <div><h2>Callar parece gratis. No lo es.</h2><p class="lede" style="margin-top:18px">Todo grupo humano —un equipo, una familia, un círculo de amigos— ordena a sus miembros según lo que aportan. Pero nadie puede valorar lo que no escucha. Cuando callas lo que sabes, te ubican según lo poco que mostraste, no según lo que vales.</p></div>
-  <ul>
-    <li><b>En tu carrera</b>Los proyectos y ascensos van a quienes se hacen escuchar, no siempre a quienes mejor trabajan.</li>
-    <li><b>En tus grupos</b>Te consultan menos, te invitan menos, pesas menos en las decisiones.</li>
-    <li><b>En tu energía</b>Días anticipando una reunión y noches repasándola.</li>
-    <li><b>En tu identidad</b>Cada silencio refuerza la historia de que «no eres de los que hablan».</li>
-  </ul>
+<section class="band tf" id="resultados"><div class="wrap">
+  <h2>Lo que cambia cuando subís los 21 escalones</h2>
+  <p class="lede" style="margin-top:14px">No es teoría para leer y olvidar. Cada capítulo termina en una acción que hacés esa misma semana.</p>
+  <div class="grid">
+    <div class="it"><b>Tomás la palabra en las reuniones</b><p>Con frases listas para entrar en la conversación y sostener tu idea sin pedir permiso.</p></div>
+    <div class="it"><b>Presentás sin que te tiemble la voz</b><p>Con un protocolo de 90 segundos para regular el cuerpo antes de hablar.</p></div>
+    <div class="it"><b>Ya no te quedás en blanco</b><p>Y si pasa, tenés un plan de cuatro pasos para retomar el hilo con calma.</p></div>
+    <div class="it"><b>Tus ideas se escuchan y se valoran</b><p>Porque aprendés a ordenarlas en estructuras simples que la gente recuerda.</p></div>
+  </div>
 </div></section>
 
 <style>
@@ -132,18 +165,56 @@ p{margin:0 0 14px}
 <section class="band dark mech" id="metodo"><div class="wrap">
   <div>
     <h2>El método: Los 21 Escalones</h2>
-    <p class="lede" style="margin-top:16px">Los consejos de siempre («respira hondo», «prepárate bien») tratan la confianza como algo que debes tener antes de hablar. Este método hace lo contrario: la confianza es el resultado de muchas repeticiones pequeñas. Construyes una escalera de 21 situaciones reales, de la más fácil a la más difícil, y la subes un escalón a la vez.</p>
+    <p class="lede" style="margin-top:16px">No necesitás años ni cambiar tu personalidad. La confianza no es algo que tenés que tener antes de hablar: es el resultado de muchas repeticiones pequeñas. Armás tu escalera de 21 situaciones reales, empezás hoy por la más fácil y subís un escalón a la vez.</p>
     <div class="perc">
-      <div><b>P · Planea</b><small>Diagnostica tu bloqueo y diseña tu escalera.</small></div>
-      <div><b>E · Elimina</b><small>Suelta las muletas y los pensamientos que te frenan.</small></div>
-      <div><b>R · Reemplaza</b><small>Herramientas para el cuerpo, la voz y el mensaje.</small></div>
-      <div><b>C · Crea</b><small>Lleva tu voz a escenarios reales, semana a semana.</small></div>
+      <div><b>P · Planeá</b><small>Diagnosticá tu bloqueo y diseñá tu escalera.</small></div>
+      <div><b>E · Eliminá</b><small>Soltá las muletas y los pensamientos que te frenan.</small></div>
+      <div><b>R · Reemplazá</b><small>Herramientas para el cuerpo, la voz y el mensaje.</small></div>
+      <div><b>C · Creá</b><small>Llevá tu voz a escenarios reales, semana a semana.</small></div>
     </div>
   </div>
   <div>
     <div class="ladder" id="ladder" aria-label="Escalera de 21 escalones en tres tramos" role="img"></div>
     <div class="tr"><div><b>Escalones 1–7 · Presencia</b>Dejar de ser invisible</div><div><b>Escalones 8–14 · Aporte</b>Que tus ideas se escuchen</div><div><b>Escalones 15–21 · Escenario</b>Sostener la atención</div></div>
   </div>
+</div></section>
+
+<style>
+.testi .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+.testi .top img{width:100%;height:auto;border-radius:16px;box-shadow:0 24px 50px -24px rgba(20,32,47,.5)}
+.testi .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+.testi .q{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--bg2);display:flex;flex-direction:column;justify-content:space-between}
+.testi .q p{font-family:Lora,Georgia,serif;font-style:italic;font-size:18px;line-height:1.5}
+.testi .by{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sub)}
+.testi .by img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.testi .by b{display:block;color:var(--ink)}
+@media(max-width:760px){.testi .top{grid-template-columns:1fr}}
+</style>
+<section class="band testi" id="testimonios"><div class="wrap">
+  <div class="top">
+    <div><h2>Lo que dicen alumnos de mis talleres de oratoria</h2><p class="lede" style="margin-top:16px">Más de 1.500 personas ya entrenaron con Jesús en talleres presenciales. Este ebook ordena ese mismo camino para que lo recorras a tu ritmo, desde tu casa.</p></div>
+    <img src="media/grupo.jpg" alt="Jesús Ibarra con participantes de uno de sus talleres de oratoria" width="1200" height="900" loading="lazy">
+  </div>
+  <div class="grid">
+    <div class="q"><p>«Pude pasar a hablar en público y no me puse roja, porque siempre me pasó cuando paso adelante a hablar.»</p><div class="by"><img src="media/av_s1.jpg" alt=""><div><b>Participante</b>Taller con estudiantes</div></div></div>
+    <div class="q"><p>«Rompés esas barreras que tenés. Te sirve para el día a día y para hablar con los clientes.»</p><div class="by"><img src="media/av_t6.jpg" alt=""><div><b>Participante</b>Taller en SkyOne Home</div></div></div>
+    <div class="q"><p>«Nos hiciste hablar, quitarnos el miedo y que podamos expresar nuestra historia.»</p><div class="by"><img src="media/av_s6.jpg" alt=""><div><b>Participante</b>Taller con estudiantes</div></div></div>
+    <div class="q"><p>«La motivación que tuviste en no tenerle miedo a hablar en público o delante de un entrevistador para un trabajo.»</p><div class="by"><img src="media/av_s9.jpg" alt=""><div><b>Participante</b>Taller con estudiantes</div></div></div>
+    <div class="q"><p>«Ver ese proceso de superación te deja una enseñanza: si ellos pueden, yo también puedo.»</p><div class="by"><img src="media/av_t4.jpg" alt=""><div><b>Participante</b>Taller en SkyOne Home</div></div></div>
+    <div class="q"><p>«Lo que más me llamó la atención es la forma en que debemos pararnos para demostrar más seguridad.»</p><div class="by"><img src="media/av_s3.jpg" alt=""><div><b>Participante</b>Taller con estudiantes</div></div></div>
+  </div>
+  <p class="note" style="margin-top:16px">Testimonios reales de participantes de los talleres presenciales de Jesús Ibarra.</p>
+</div></section>
+
+<style>
+.author .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.author img{width:min(100%,380px);height:auto;border-radius:16px;display:block}
+.author .big{font-family:'Bebas Neue';font-size:clamp(48px,7vw,84px);line-height:.92;color:#D9B66E;margin-bottom:14px}
+@media(max-width:760px){.author .wrap{grid-template-columns:1fr}.author img{width:70%}}
+</style>
+<section class="band dark author"><div class="wrap">
+  <img src="media/jesus.jpg" alt="Jesús Ibarra dando una charla" width="700" height="867" loading="lazy">
+  <div><div class="big">Jesús Ibarra</div><p class="lede" style="color:#C9CFD8">Campeón Nacional de Oratoria de Paraguay (2025) y miembro de la Cámara Internacional de Conferencistas. Ya entrenó a más de 1.500 personas. No nació así: llegó a Asunción desde el interior con la voz temblando y aprendió que la voz se entrena como cualquier otra capacidad, con un plan, repeticiones pequeñas y paciencia. Este libro ordena ese camino para que lo recorras vos.</p></div>
 </div></section>
 
 <style>
@@ -160,29 +231,6 @@ p{margin:0 0 14px}
 </div></section>
 
 <style>
-.inc .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
-.inc img{width:min(100%,340px);border-radius:6px;box-shadow:0 24px 50px -20px rgba(20,32,47,.5)}
-.inc ul{list-style:none;padding:0;margin:20px 0 0}
-.inc li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--line)}
-.inc li::before{content:"";position:absolute;left:0;top:18px;width:18px;height:3px;background:var(--g)}
-@media(max-width:760px){.inc .wrap{grid-template-columns:1fr}.inc img{width:60%}}
-</style>
-<section class="band inc" style="background:var(--bg2)"><div class="wrap">
-  <img src="portada.jpg" alt="Portada de Los 21 Escalones" width="533" height="800" loading="lazy">
-  <div>
-    <h2>Qué incluye el ebook</h2>
-    <ul>
-      <li>166 páginas con diseño editorial, índice navegable y referencias verificables.</li>
-      <li>El método completo de 21 escalones, organizado con PERC.</li>
-      <li>Herramientas concretas: respiración de 90 segundos, estructuras PREP, PSP, PPF y QPA, protocolo PARA para cuando te quedas en blanco.</li>
-      <li>Escenarios reales: reuniones, presentaciones, videollamadas, entrevistas y conversaciones con jefes.</li>
-      <li>Plan de implementación de 12 semanas.</li>
-      <li>Formatos PDF y EPUB.</li>
-    </ul>
-  </div>
-</div></section>
-
-<style>
 .bonos .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:32px}
 .bn{border:1px solid #2A3950;border-radius:16px;padding:24px;background:rgba(255,255,255,.04)}
 .bn .t{font-family:'Bebas Neue';font-size:18px;color:#D9B66E}
@@ -190,11 +238,11 @@ p{margin:0 0 14px}
 .bn p{color:#C9CFD8;margin:0}
 </style>
 <section class="band dark bonos" id="bonos"><div class="wrap">
-  <h2>Y además, tres bonos para aplicarlo</h2>
+  <h2>Y además, tres bonos para aplicarlo desde el primer día</h2>
   <div class="grid">
-    <div class="bn"><div class="t">Bono 1</div><h3>Bitácora de los 21 Escalones</h3><p>Tu cuaderno imprimible: Mapa de Situaciones, tu escalera, 24 fichas de registro, revisión semanal y contrato con tu voz.</p></div>
-    <div class="bn"><div class="t">Bono 2</div><h3>Guiones de Bolsillo</h3><p>49 frases listas para tomar la palabra, sostener tu idea, ganar tiempo, decir «no lo sé», discrepar y pedir a un superior.</p></div>
-    <div class="bn"><div class="t">Bono 3</div><h3>Kit Día D</h3><p>El protocolo completo para preparar cualquier presentación: checklist desde dos semanas antes, plantillas y plan de emergencia.</p></div>
+    <div class="bn"><div class="t">Bono 1 · Para no abandonar</div><h3>Bitácora de los 21 Escalones</h3><p>Tu cuaderno imprimible: Mapa de Situaciones, tu escalera, 24 fichas de registro, revisión semanal y contrato con tu voz.</p></div>
+    <div class="bn"><div class="t">Bono 2 · Para cuando no sabés qué decir</div><h3>Guiones de Bolsillo</h3><p>49 frases listas para tomar la palabra, sostener tu idea, ganar tiempo, decir «no lo sé», discrepar y pedir a un superior.</p></div>
+    <div class="bn"><div class="t">Bono 3 · Para tu próxima presentación</div><h3>Kit Día D</h3><p>El protocolo completo para preparar cualquier presentación: checklist desde dos semanas antes, plantillas y plan de emergencia.</p></div>
   </div>
 </div></section>
 
@@ -211,9 +259,9 @@ p{margin:0 0 14px}
 .guar b{color:var(--ink)}
 </style>
 <section class="band offer" id="oferta"><div class="wrap"><div class="box">
-  <h2>Todo lo que recibes hoy</h2>
+  <h2>Todo lo que recibís hoy</h2>
   <table>
-    <tr><td>Ebook <b>Los 21 Escalones</b> (PDF y EPUB)</td><td>USD 27</td></tr>
+    <tr><td>Ebook <b>Los 21 Escalones</b>: 166 páginas, 30 capítulos, PDF y EPUB</td><td>USD 27</td></tr>
     <tr><td>Bono 1 · Bitácora de los 21 Escalones</td><td>USD 9</td></tr>
     <tr><td>Bono 2 · Guiones de Bolsillo</td><td>USD 9</td></tr>
     <tr><td>Bono 3 · Kit Día D</td><td>USD 9</td></tr>
@@ -224,18 +272,8 @@ p{margin:0 0 14px}
   <a class="btn js-checkout" href="https://pay.hotmart.com/O108902169A?off=zf18b9pw">Quiero Los 21 Escalones ahora</a>
   <p class="note" style="text-align:center;margin-top:10px">Pago seguro procesado por Hotmart · Acceso inmediato por correo</p>
   <div class="guar"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#C49A45" stroke-width="2"/><path d="M12 20l5 5 11-11" fill="none" stroke="#C49A45" stroke-width="2.5"/></svg>
-  <div><b>Garantía de 7 días.</b> Si el material no es para ti, solicitas el reembolso desde Hotmart dentro de los 7 días posteriores a la compra, según su política de reembolsos.</div></div>
+  <div><b>Garantía de 7 días. El riesgo es mío.</b> Si en 7 días sentís que no es para vos, pedís el reembolso desde Hotmart, según su política de reembolsos.</div></div>
 </div></div></section>
-
-<style>
-.author .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,64px);align-items:center}
-.author .big{font-family:'Bebas Neue';font-size:clamp(56px,9vw,110px);line-height:.9;color:#D9B66E}
-@media(max-width:760px){.author .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band dark author"><div class="wrap">
-  <div class="big">Jesús<br>Ibarra</div>
-  <div><p class="lede" style="color:#C9CFD8">Campeón Nacional de Oratoria de Paraguay (2025) y miembro de la Cámara Internacional de Conferencistas. Empezó siendo tímido, en el interior de Paraguay, y aprendió que la voz se entrena como cualquier otra capacidad: con un plan, repeticiones pequeñas y paciencia. Este libro ordena ese camino para que puedas recorrerlo tú.</p></div>
-</div></section>
 
 <style>
 .faq details{border-bottom:1px solid var(--line);padding:4px 0}
@@ -261,29 +299,29 @@ footer p{margin:4px 0}
 <section class="band dark final"><div class="wrap">
   <svg width="66" height="78" viewBox="0 0 66 78" aria-hidden="true"><use href="#sym"/></svg>
   <h2>Tu voz ya existe.<br>Solo falta el primer escalón.</h2>
-  <p class="lede">Empieza hoy con un escalón pequeño. La confianza llega después.</p>
-  <a class="btn js-checkout" href="https://pay.hotmart.com/O108902169A?off=zf18b9pw">Quiero empezar ahora</a>
+  <p class="lede">Empezá hoy con un escalón pequeño. La confianza llega después.</p>
+  <a class="btn js-checkout" href="https://pay.hotmart.com/O108902169A?off=zf18b9pw">Quiero empezar ahora por USD 17</a>
 </div></section>
 <footer><p>© 2026 Jesús Ibarra · Los 21 Escalones</p><p>Este producto ofrece entrenamiento en habilidades de comunicación con fines educativos. No sustituye la atención psicológica profesional. Los resultados dependen de la práctica de cada persona y no están garantizados.</p></footer>
 
 <script>
 {
   const pilares=[
-    ["01","Comprende tu bloqueo",["Por qué te quedas en blanco","Timidez, introversión y ansiedad social","El ciclo que te mantiene callado","El costo invisible de callar","Tu Mapa de Situaciones"]],
-    ["02","Planea tu escalera",["La confianza es un residuo de repeticiones","Define tu objetivo concreto","Construye tu Escalera de la Voz","Mide tu progreso","Tu primera semana"]],
-    ["03","Elimina lo que te frena",["Las muletas que sostienen tu miedo","Los pensamientos que te hablan antes que tú","El mito del discurso impecable","Nadie te mira tanto como crees","La autopsia nocturna"]],
-    ["04","Cuerpo y voz bajo presión",["Regula tu cuerpo en 90 segundos","Los nervios como energía","Postura, mirada y manos","Una voz que se escucha","Qué hacer cuando te quedas en blanco"]],
+    ["01","Comprendé tu bloqueo",["Por qué te quedás en blanco","Timidez, introversión y ansiedad social","El ciclo que te mantiene callado","El costo invisible de callar","Tu Mapa de Situaciones"]],
+    ["02","Planeá tu escalera",["La confianza es un residuo de repeticiones","Definí tu objetivo concreto","Construí tu Escalera de la Voz","Medí tu progreso","Tu primera semana"]],
+    ["03","Eliminá lo que te frena",["Las muletas que sostienen tu miedo","Los pensamientos que te hablan antes que vos","El mito del discurso impecable","Nadie te mira tanto como crees","La autopsia nocturna"]],
+    ["04","Cuerpo y voz bajo presión",["Regulá tu cuerpo en 90 segundos","Los nervios como energía","Postura, mirada y manos","Una voz que se escucha","Qué hacer cuando te quedás en blanco"]],
     ["05","Qué decir y cómo ordenarlo",["La regla de la idea única","Estructuras de bolsillo","La primera y la última frase","Preguntas difíciles sin pánico","Historias que se recuerdan"]],
     ["06","Tu voz en escenarios reales",["Reuniones","Presentaciones","Videollamadas y cámara","Entrevistas y conversaciones con jefes","Tu rutina semanal de la voz"]]];
   document.getElementById('pgrid').innerHTML=pilares.map(([n,t,c])=>`<div class="pl"><div class="n">${n}</div><h3>${t}</h3><ul>${c.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
   const faq=[
-    ["¿Sirve si soy muy tímido o introvertido?","Sí: el libro está escrito precisamente para ti. No te pide cambiar tu personalidad, sino entrenar un miedo concreto con pasos pequeños, empezando por situaciones que te incomoden apenas un poco."],
+    ["¿Sirve si soy muy tímido o introvertido?","Sí: el libro está escrito precisamente para vos. No te pide cambiar tu personalidad, sino entrenar un miedo concreto con pasos pequeños, empezando por situaciones que te incomoden apenas un poco."],
     ["¿En cuánto tiempo veré cambios?","Depende de tu punto de partida y de cuánto practiques. El libro propone un plan orientativo de 12 semanas con unos 20 minutos diarios y tres a cinco exposiciones pequeñas por semana. No prometemos plazos garantizados."],
     ["¿Necesito hablar en público en un escenario?","No. Los ejemplos se centran en el trabajo (reuniones, videollamadas, presentaciones, entrevistas) y en la vida social. Cada escalón se adapta a tu realidad."],
     ["¿Es un tratamiento psicológico?","No. Es un entrenamiento en habilidades de comunicación basado en principios estudiados por la psicología. Si tu miedo es muy intenso o afecta seriamente tu vida, te recomendamos consultar a un profesional."],
-    ["¿Cómo recibo el material?","Después del pago, Hotmart te envía un correo con el acceso. Descargas el ebook en PDF y EPUB, y los tres bonos en PDF."],
-    ["¿Y si no me gusta?","Tienes 7 días para pedir el reembolso desde Hotmart, según su política de reembolsos."]];
+    ["¿Cómo recibo el material?","Después del pago, Hotmart te envía un correo con el acceso. Descargás el ebook en PDF y EPUB, y los tres bonos en PDF."],
+    ["¿Y si no me gusta?","Tenés 7 días para pedir el reembolso desde Hotmart, según su política de reembolsos."]];
   document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
   const L=document.getElementById('ladder');
